@@ -2,7 +2,7 @@
 
 Interactive desktop application for heatmap analysis of tabular scientific data.
 
-**Citation: Elazab A (2026).**
+**Citation:** Elazab, A. (2026). *HeatmapAnalyzer: Interactive heatmap analysis tool with clustering, imputation, and scientific visualization*.
 
 ## Features
 - Hierarchical clustering with dendrograms
@@ -11,6 +11,12 @@ Interactive desktop application for heatmap analysis of tabular scientific data.
 - Customizable colormaps and visualization
 - Replicate handling and scientific disclosure warnings
 - Headless test suite and GitHub Actions CI (Python 3.9–3.12)
+
+## Citation
+
+If you use HeatmapAnalyzer in academic work, please cite:
+
+> Elazab, A. (2026). HeatmapAnalyzer: An interactive desktop tool for heatmap analysis, hierarchical clustering, imputation, and scientific visualization of tabular data. [Software]. https://github.com/elazabemah-commits/HeatmapAnalyzer
 
 ## Files
 - `Heatmap.py` — main application (replace with full source from the release zip if needed)
@@ -34,9 +40,6 @@ Run tests:
 python test_heatmap.py
 ```
 or on Windows: `RUN_TESTS.bat`.
-
-## Citation
-Elazab A (2026). HeatmapAnalyzer.
 
 ## License
 All rights reserved unless otherwise noted by the author.
